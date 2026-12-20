@@ -22,8 +22,8 @@
 ├── CLAUDE.md / AGENTS.md           # AI 協作規則（兩份內容相同，修改時須同步）
 ├── .github/
 │   └── workflows/test.yml          # GitHub Actions CI：Unit + Integration Test（不跑 E2E）
-├── README.md                       # 第四場作業前置準備與素材說明
-├── docs/                           # 專案文件；plans/ 放開發中計畫，完成後移至 plans/archive/
+├── README.md                       # 專案介紹：AI 開發流程、交付內容與本機執行
+├── docs/                           # 專案文件；plans/ 放開發中計畫，完成後移至 plans/archive/；course-assignment.md 為課程作業說明
 │
 ├── src/
 │   ├── database.js                 # 資料庫初始化：建表、WAL 模式、foreign keys、種子資料（admin + 8 個花卉商品）
