@@ -104,5 +104,6 @@ Vitest 與 Integration Test 皆使用記憶體 SQLite，不會修改專案根目
 | [FEATURES.md](./FEATURES.md) | 功能列表與完成狀態（含行為描述） |
 | [TESTING.md](./TESTING.md) | 測試規範與指南 |
 | [CHANGELOG.md](./CHANGELOG.md) | 更新日誌 |
+| [course-assignment.md](./course-assignment.md) | 課程作業說明（範本原本的 README） |
 | [plans/](./plans/) | 開發計畫目錄 |
 | [plans/archive/](./plans/archive/) | 已完成計畫歸檔 |
